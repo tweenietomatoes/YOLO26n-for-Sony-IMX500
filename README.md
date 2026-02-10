@@ -14,7 +14,9 @@ YOLO26n object detection, post-processed for the Raspberry Pi AI Camera NPU.
 
 ```bash
 sudo cp imx500_network_yolo26n_pp.rpk /usr/share/imx500-models/
-#Example
+```
+## Example
+```bash
 
 from picamera2 import Picamera2
 from picamera2.devices import IMX500
